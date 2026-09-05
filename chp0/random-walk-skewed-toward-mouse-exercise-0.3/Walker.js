@@ -18,15 +18,18 @@ class Walker {
             if (mouseY) {
                 this.my = mouseY;
             }
-            if (this.x > this.mx) {
-                this.x--;
+            if (choice < 0.25) {
+                if (this.x > this.mx) {
+                    this.x--;
+                } else {
+                    this.x++;
+                }
             } else {
-                this.x++;
-            }
-            if (this.y > this.my) {
-                this.y--;
-            } else {
-                this.y++;
+                if (this.y > this.my) {
+                    this.y--;
+                } else {
+                    this.y++;
+                }
             }
         } else if (choice < 0.625) {
             this.x++;

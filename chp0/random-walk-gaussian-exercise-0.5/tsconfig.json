@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": ["DOM", "ES2022"],
+    "strict": true,
+    "allowJs": true,
+    "checkJs": true,
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "../random-walk-skewed-toward-mouse-exercise-0.3/**/*.ts",
+    "../random-walk-skewed-toward-mouse-exercise-0.3/**/*.js",
+    "../random-walk-skewed-toward-mouse-exercise-0.3/assets/types/**/*.d.ts"
+  ],
+  "exclude": [
+    "../random-walk-skewed-toward-mouse-exercise-0.3/node_modules",
+    "../random-walk-skewed-toward-mouse-exercise-0.3/dist",
+    "../random-walk-skewed-toward-mouse-exercise-0.3/build"
+  ]
+}
