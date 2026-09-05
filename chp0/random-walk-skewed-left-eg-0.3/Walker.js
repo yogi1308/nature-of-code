@@ -2,6 +2,8 @@ class Walker {
     constructor() {
         this.x = width / 2;
         this.y = height / 2;
+        this.mx = 0;
+        this.my = 0;
     }
     show() {
         stroke(0);
@@ -9,14 +11,31 @@ class Walker {
     }
     step() {
         let choice = random(1);
-        if (choice < 0.2) {
-            this.y++;
-        } else if (choice > 0.2 && choice < 0.4) {
-            this.y--;
-        } else if (choice > 0.4 && choice < 0.6) {
+        if (choice < 0.5) {
+            if (mouseX) {
+                this.mx = mouseX;
+            }
+            if (mouseY) {
+                this.my = mouseY;
+            }
+            if (this.x > this.mx) {
+                this.x--;
+            } else {
+                this.x++;
+            }
+            if (this.y > this.my) {
+                this.y--;
+            } else {
+                this.y++;
+            }
+        } else if (choice < 0.625) {
             this.x++;
-        } else {
+        } else if (choice < 0.75) {
             this.x--;
+        } else if (choice < 0.875) {
+            this.y++;
+        } else {
+            this.y--;
         }
     }
 }

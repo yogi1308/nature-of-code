@@ -1,6 +1,6 @@
 let walker
 function setup() {
-    createCanvas(400, 400)
+    createCanvas(400, 400).style('border', '1px solid black')
     walker = new Walker()
     background(255)
 }
