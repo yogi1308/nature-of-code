@@ -10,16 +10,9 @@ class Walker {
         point(this.x, this.y);
     }
     step() {
-        let choice = random(1);
-        let dist = randomGaussian()
-        if (choice < 0.25) {
-            this.y += dist
-        } else if (choice < 0.5) {
-            this.x += dist
-        } else if (choice < 0.75) {
-            this.x += dist
-        } else {
-            this.y += dist
-        }
+        let xstep = randomGaussian(0, 3);
+        let ystep = randomGaussian(0, 3);
+        this.x += xstep;
+        this.y += ystep;
     }
 }

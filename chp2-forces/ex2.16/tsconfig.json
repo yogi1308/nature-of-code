@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "lib": ["DOM", "ES2022"],
+        "strict": true,
+        "allowJs": true,
+        "checkJs": true,
+        "moduleResolution": "bundler",
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true
+    },
+    "include": [
+        "../ex2.16/**/*.ts",
+        "../ex2.16/**/*.js",
+        "../ex2.16/assets/types/**/*.d.ts"
+    ],
+    "exclude": ["../ex2.16/node_modules", "../ex2.16/dist", "../ex2.16/build"]
+}
