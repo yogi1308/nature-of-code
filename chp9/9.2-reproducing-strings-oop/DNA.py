@@ -14,6 +14,10 @@ class DNA:
             if self.genes[i] == self.target[i]:
                 score += 1
         self.fitness = score / len(self.target)
+        # self.fitness = score * score
+        # self.fitness = ( score * score ) / len(self.target)
+        # self.fitness = pow(2, score) 
+        # self.fitness = pow(2, score) / len(self.target)
 
     def mutate(self, mutation_rate):
         for i in range(len(self.genes)):
